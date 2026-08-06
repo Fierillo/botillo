@@ -1,0 +1,22 @@
+packages:
+  - '.'
+
+minimumReleaseAge: 4320
+minimumReleaseAgeStrict: true
+minimumReleaseAgeIgnoreMissingTime: false
+
+trustPolicy: no-downgrade
+trustPolicyExclude:
+  - 'undici-types@6.20.0'
+  - 'undici@6.19.8'
+trustLockfile: false
+blockExoticSubdeps: true
+strictDepBuilds: true
+allowBuilds:
+  'bufferutil': true
+  'utf-8-validate': true
+  'es5-ext': true
+  'sharp': true
+  'semver@7.7.4': true
+  'undici-types@6.20.0': true
+  'undici@6.19.8': true

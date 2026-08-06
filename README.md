@@ -14,9 +14,9 @@ Now install Git:
 
 https://git-scm.com/download/win
 
-Then, install pnpm (using PowerShell as administrator):
+Then, enable pnpm (using PowerShell as administrator):
 ```
-npm install -g pnpm
+corepack enable
 ```
 Here you go! You can now clone the repository and install the dependencies:
 ```
@@ -37,9 +37,9 @@ Install the dependencies:
 
 ```
 sudo apt update
-sudo apt install nodejs npm
+sudo apt install nodejs
 sudo apt install git
-npm install -g pnpm
+corepack enable
 ```
 Now clone the repository and install the dependencies:
 ```
@@ -60,7 +60,7 @@ Install the dependencies:
 ```
 brew install node
 brew install git
-npm install -g pnpm
+corepack enable
 ```
 Now clone the repository and install the dependencies:
 ```
