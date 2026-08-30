@@ -1,5 +1,8 @@
+
+
 # Botillo
 Simple Discord/Telegram bot that returns the latest daily HIGH/LOW price of Bitcoin.
+Before running the bot, create a `.env` file with `DISCORD_BOT_TOKEN`, `TELEGRAM_BOT_TOKEN`, and `NWC_CONNECTION_STRING`.
 ## Installation:
 ### Windows
 <details>
